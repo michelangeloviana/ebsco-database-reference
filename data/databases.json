@@ -1,0 +1,2203 @@
+{
+  "version": "1.0",
+  "lastUpdated": "2026-12-04",
+  "source": "EBSCOhost Database Short Names List",
+  "databases": [
+    {
+      "name": "Abstracts in Social Gerontology",
+      "code": "27h"
+    },
+    {
+      "name": "Academic Search Alumni Edition",
+      "code": "a2h"
+    },
+    {
+      "name": "Academic Search Complete",
+      "code": "a9h"
+    },
+    {
+      "name": "Academic Search Elite",
+      "code": "afh"
+    },
+    {
+      "name": "Academic Search Main Edition",
+      "code": "asm"
+    },
+    {
+      "name": "Academic Search Premier",
+      "code": "aph"
+    },
+    {
+      "name": "Academic Search Ultimate",
+      "code": "asn"
+    },
+    {
+      "name": "Advanced Placement Source",
+      "code": "aqh"
+    },
+    {
+      "name": "Advanstar Communications Collection",
+      "code": "apv"
+    },
+    {
+      "name": "Advertising Periodicals, 1815-1888",
+      "code": "apd"
+    },
+    {
+      "name": "Africa-wide NiPAD",
+      "code": "awn"
+    },
+    {
+      "name": "African American Historical Series Collection",
+      "code": "h7i"
+    },
+    {
+      "name": "AgeLine",
+      "code": "gnh"
+    },
+    {
+      "name": "AgeLine with Full Text",
+      "code": "agl"
+    },
+    {
+      "name": "Agricola",
+      "code": "agr"
+    },
+    {
+      "name": "Agricultural Periodicals from the Southern, Midwestern, and Western U.S., 1800-1878",
+      "code": "apm"
+    },
+    {
+      "name": "Alt-HealthWatch",
+      "code": "awh"
+    },
+    {
+      "name": "Alternative Medicine and Health, 1810-1877",
+      "code": "alm"
+    },
+    {
+      "name": "Alternative Press Index",
+      "code": "apn"
+    },
+    {
+      "name": "Alternative Press Index Archive",
+      "code": "alr"
+    },
+    {
+      "name": "AMA Archive",
+      "code": "veh"
+    },
+    {
+      "name": "AMED (Alternative Medicine)",
+      "code": "amed"
+    },
+    {
+      "name": "America: History & Life",
+      "code": "ahl"
+    },
+    {
+      "name": "America: History & Life with Full Text",
+      "code": "31h"
+    },
+    {
+      "name": "American Antiquarian Society (AAS) Historical Periodicals Collection: Series 1",
+      "code": "h9h"
+    },
+    {
+      "name": "American Antiquarian Society (AAS) Historical Periodicals Collection: Series 2",
+      "code": "h9i"
+    },
+    {
+      "name": "American Antiquarian Society (AAS) Historical Periodicals Collection: Series 3",
+      "code": "h9j"
+    },
+    {
+      "name": "American Antiquarian Society (AAS) Historical Periodicals Collection: Series 4",
+      "code": "h9k"
+    },
+    {
+      "name": "American Antiquarian Society (AAS) Historical Periodicals Collection: Series 5",
+      "code": "h9m"
+    },
+    {
+      "name": "American Bibliography of Slavic & Eastern European Studies",
+      "code": "sbh"
+    },
+    {
+      "name": "American Diabetes Association Collection",
+      "code": "aoh"
+    },
+    {
+      "name": "American Heritage Children's Dictionary",
+      "code": "dch"
+    },
+    {
+      "name": "American Humanities Index",
+      "code": "hhh"
+    },
+    {
+      "name": "American Theological Library Association (Atla) Historical Monographs Collection: Series 1",
+      "code": "h7h"
+    },
+    {
+      "name": "American Theological Library Association (Atla) Historical Monographs Collection: Series 2",
+      "code": "h8h"
+    },
+    {
+      "name": "Anthropological Index Online",
+      "code": "ani"
+    },
+    {
+      "name": "Anthropological Literature",
+      "code": "anl"
+    },
+    {
+      "name": "Anthropology Plus",
+      "code": "ant"
+    },
+    {
+      "name": "AOM Archive",
+      "code": "vfh"
+    },
+    {
+      "name": "APA PsycArticles",
+      "code": "pdh"
+    },
+    {
+      "name": "APA PsycBooks",
+      "code": "pzh"
+    },
+    {
+      "name": "APA PsycExtra",
+      "code": "pxh"
+    },
+    {
+      "name": "APA PsycInfo",
+      "code": "psyh"
+    },
+    {
+      "name": "APA PsycTests",
+      "code": "pst"
+    },
+    {
+      "name": "APA PsycTherapy",
+      "code": "ldpsy"
+    },
+    {
+      "name": "Applied Science & Business Periodicals Retrospective: 1913-1983 (H.W. Wilson)",
+      "code": "asb"
+    },
+    {
+      "name": "Applied Science & Technology Abstracts (H.W. Wilson)",
+      "code": "asa"
+    },
+    {
+      "name": "Applied Science & Technology Full Text (H.W. Wilson)",
+      "code": "asf"
+    },
+    {
+      "name": "Applied Science & Technology Index (H.W. Wilson)",
+      "code": "asi"
+    },
+    {
+      "name": "Applied Science & Technology Index Retrospective 1913-1983 (H.W. Wilson)",
+      "code": "ast"
+    },
+    {
+      "name": "Applied Science & Technology Source",
+      "code": "aci"
+    },
+    {
+      "name": "Applied Science & Technology Source Ultimate",
+      "code": "aps"
+    },
+    {
+      "name": "Arab e-Marefa",
+      "code": "aed"
+    },
+    {
+      "name": "Arab World Research Source",
+      "code": "awr"
+    },
+    {
+      "name": "Architectural Digest Archive",
+      "code": "ada"
+    },
+    {
+      "name": "Arctic and Antarctic Regions",
+      "code": "fih"
+    },
+    {
+      "name": "Arctic & Antarctic Studies Source",
+      "code": "aas"
+    },
+    {
+      "name": "Art Abstracts (H.W. Wilson)",
+      "code": "aax"
+    },
+    {
+      "name": "Art Full Text (H.W. Wilson)",
+      "code": "aft"
+    },
+    {
+      "name": "Art Index (H.W. Wilson)",
+      "code": "aai"
+    },
+    {
+      "name": "Art Index Retrospective: 1929-1984 (H.W. Wilson)",
+      "code": "air"
+    },
+    {
+      "name": "Art Magazine Collection Archives",
+      "code": "ara"
+    },
+    {
+      "name": "Art Complete",
+      "code": "vth"
+    },
+    {
+      "name": "Art Source",
+      "code": "asu"
+    },
+    {
+      "name": "Art Source Ultimate",
+      "code": "aau"
+    },
+    {
+      "name": "Arte Publico Hispanic Historical Collection: Series 1",
+      "code": "h6a"
+    },
+    {
+      "name": "Articles by Wharton Faculty",
+      "code": "wah"
+    },
+    {
+      "name": "ASHP Patient Medication Information",
+      "code": "l0h"
+    },
+    {
+      "name": "Associated Press Images Collection",
+      "code": "apg"
+    },
+    {
+      "name": "Associates Program Source",
+      "code": "oih"
+    },
+    {
+      "name": "Associates Programs Source Plus",
+      "code": "p6h"
+    },
+    {
+      "name": "Atla",
+      "code": "reh"
+    },
+    {
+      "name": "Atla Catholic Periodical and Literature Index",
+      "code": "vah"
+    },
+    {
+      "name": "Atla Religion Database with AtlaSerials",
+      "code": "rfh"
+    },
+    {
+      "name": "Atla Religion Database with AtlaSerials PLUS",
+      "code": "lsdar"
+    },
+    {
+      "name": "AtlaSerials, Religion Collection",
+      "code": "a6h"
+    },
+    {
+      "name": "AtlaSerials, Religion Collection PLUS",
+      "code": "lsdah"
+    },
+    {
+      "name": "Australia/New Zealand Points of View Reference Center",
+      "code": "apr"
+    },
+    {
+      "name": "Australia/New Zealand Reference Centre",
+      "code": "anh"
+    },
+    {
+      "name": "Australia/New Zealand Reference Centre Plus",
+      "code": "azh"
+    },
+    {
+      "name": "Avery Index to Architectural Periodicals",
+      "code": "bvh"
+    },
+    {
+      "name": "Avery Index to Architectural Periodicals with Full Text",
+      "code": "aif"
+    },
+    {
+      "name": "Bibliography of Indigenous Peoples in North America",
+      "code": "fph"
+    },
+    {
+      "name": "Biography Collection Complete",
+      "code": "b5h"
+    },
+    {
+      "name": "Biography Index Past & Present (H.W. Wilson)",
+      "code": "bit"
+    },
+    {
+      "name": "Biography Index Retrospective: 1946-1983 (H.W. Wilson)",
+      "code": "bir"
+    },
+    {
+      "name": "Biography Reference Bank (H.W. Wilson)",
+      "code": "brb"
+    },
+    {
+      "name": "Biography Reference Source",
+      "code": "b6h"
+    },
+    {
+      "name": "Biography Reference Source eBook Subscription",
+      "code": "e868sww"
+    },
+    {
+      "name": "Biological & Agricultural Index Plus (H.W. Wilson)",
+      "code": "bai"
+    },
+    {
+      "name": "Biological Abstracts",
+      "code": "bxh"
+    },
+    {
+      "name": "Biological Abstracts Archive: 1926-1968",
+      "code": "baa"
+    },
+    {
+      "name": "Biological Abstracts 1969-present",
+      "code": "boh"
+    },
+    {
+      "name": "Biomedical Reference Collection: Basic",
+      "code": "bmh"
+    },
+    {
+      "name": "Biomedical Reference Collection: Comprehensive",
+      "code": "byh"
+    },
+    {
+      "name": "Biomedical Reference Collection: Corporate",
+      "code": "cxh"
+    },
+    {
+      "name": "BIOSIS Previews",
+      "code": "lsdbip"
+    },
+    {
+      "name": "BIR Entertainment",
+      "code": "kfh"
+    },
+    {
+      "name": "Blackwell Encyclopedia of Management Library",
+      "code": "lmh"
+    },
+    {
+      "name": "Bloomberg Businessweek Archive",
+      "code": "bwa"
+    },
+    {
+      "name": "Book Collection: Nonfiction",
+      "code": "ndh"
+    },
+    {
+      "name": "Book Collection: Nonfiction: Elementary School Edition",
+      "code": "n4h"
+    },
+    {
+      "name": "Book Collection: Nonfiction: High School Edition",
+      "code": "n9h"
+    },
+    {
+      "name": "Book Collection: Nonfiction: Middle School Edition",
+      "code": "n8h"
+    },
+    {
+      "name": "Book Index with Reviews",
+      "code": "kdh"
+    },
+    {
+      "name": "Book Review Digest Plus (H.W. Wilson)",
+      "code": "brd"
+    },
+    {
+      "name": "Britannica Biography Collection",
+      "code": "bgh"
+    },
+    {
+      "name": "Britannica Online Collection",
+      "code": "qoh"
+    },
+    {
+      "name": "British Education Index",
+      "code": "bri"
+    },
+    {
+      "name": "British Nursing Index",
+      "code": "bnh"
+    },
+    {
+      "name": "Business, Industrial and Professional Periodicals, 1774-1858",
+      "code": "tpp"
+    },
+    {
+      "name": "Business Abstracts with Full Text (H.W. Wilson)",
+      "code": "bft"
+    },
+    {
+      "name": "Business Book Summaries",
+      "code": "qbh"
+    },
+    {
+      "name": "Business Continuity & Disaster Recovery Reference Center",
+      "code": "bcr"
+    },
+    {
+      "name": "Business Management & Intelligence Collection for EBSCOhost AI Exchange",
+      "code": "axb"
+    },
+    {
+      "name": "Business Periodicals Index Retrospective: 1913-1982 (H.W. Wilson)",
+      "code": "bpr"
+    },
+    {
+      "name": "Business Source Alumni Edition",
+      "code": "bah"
+    },
+    {
+      "name": "Business Source Complete",
+      "code": "bth"
+    },
+    {
+      "name": "Business Source Corporate",
+      "code": "bch"
+    },
+    {
+      "name": "Business Source Corporate Plus",
+      "code": "plh"
+    },
+    {
+      "name": "Business Source Elite",
+      "code": "bsh"
+    },
+    {
+      "name": "Business Source Main Edition",
+      "code": "bme"
+    },
+    {
+      "name": "Business Source Premier",
+      "code": "buh"
+    },
+    {
+      "name": "Business Source Ultimate",
+      "code": "bsu"
+    },
+    {
+      "name": "CAB Abstracts",
+      "code": "lah"
+    },
+    {
+      "name": "CAB Abstracts 1990-present",
+      "code": "lbh"
+    },
+    {
+      "name": "CAB Abstracts Archive",
+      "code": "ldh"
+    },
+    {
+      "name": "CAB Abstracts with Full Text",
+      "code": "cbt"
+    },
+    {
+      "name": "Canadian Literary Centre",
+      "code": "cjh"
+    },
+    {
+      "name": "Canadian Literary Journals",
+      "code": "joh"
+    },
+    {
+      "name": "Canadian Nurses Association Collection",
+      "code": "c0h"
+    },
+    {
+      "name": "Canadian Periodicals, 1790-1877",
+      "code": "cap"
+    },
+    {
+      "name": "Canadian Points of View Reference Centre",
+      "code": "p3h"
+    },
+    {
+      "name": "Canadian Reference Centre",
+      "code": "rch"
+    },
+    {
+      "name": "Canadian Reference Centre Main Edition",
+      "code": "crm"
+    },
+    {
+      "name": "Canadian Sports Database",
+      "code": "2ch"
+    },
+    {
+      "name": "CancerLit",
+      "code": "can"
+    },
+    {
+      "name": "Caribbean Search",
+      "code": "b7h"
+    },
+    {
+      "name": "Catholic, Lutheran, Methodist, and Episcopal Periodicals, 1979-1904",
+      "code": "clp"
+    },
+    {
+      "name": "Central & Eastern European Academic Source",
+      "code": "e5h"
+    },
+    {
+      "name": "Chemical Hazard Information Library",
+      "code": "che"
+    },
+    {
+      "name": "Chicano Database",
+      "code": "chd"
+    },
+    {
+      "name": "Child & Adolescent Studies Source",
+      "code": "cda"
+    },
+    {
+      "name": "Child & Adolescent Studies Source eBook Collection",
+      "code": "e063sww"
+    },
+    {
+      "name": "Child Development & Adolescent Studies",
+      "code": "fgh"
+    },
+    {
+      "name": "Children's Core Collection (H.W. Wilson)",
+      "code": "ccx"
+    },
+    {
+      "name": "Chinese Insight",
+      "code": "arl"
+    },
+    {
+      "name": "Christian Periodical Index",
+      "code": "33h"
+    },
+    {
+      "name": "CINAHL",
+      "code": "cin20"
+    },
+    {
+      "name": "CINAHL Complete",
+      "code": "ccm"
+    },
+    {
+      "name": "CINAHL Plus",
+      "code": "jlh"
+    },
+    {
+      "name": "CINAHL Plus with Full Text",
+      "code": "rzh"
+    },
+    {
+      "name": "CINAHL with Full Text",
+      "code": "c8h"
+    },
+    {
+      "name": "CINAHL Ultimate",
+      "code": "cul"
+    },
+    {
+      "name": "Civil War Primary Source Documents",
+      "code": "h5c"
+    },
+    {
+      "name": "Clinical Reference Systems",
+      "code": "prs"
+    },
+    {
+      "name": "Cochrane Central Register of Controlled Trials",
+      "code": "cgh"
+    },
+    {
+      "name": "Cochrane Clinical Answers",
+      "code": "lsdcca"
+    },
+    {
+      "name": "Cochrane Database of Systematic Reviews (CDSR)",
+      "code": "chh"
+    },
+    {
+      "name": "Cochrane Methodology Register (CMR)",
+      "code": "cmr"
+    },
+    {
+      "name": "Communication & Mass Media CompleteTM",
+      "code": "ufh"
+    },
+    {
+      "name": "Communication Abstracts",
+      "code": "cax"
+    },
+    {
+      "name": "Communication Science and Disorders",
+      "code": "ynh"
+    },
+    {
+      "name": "Communication Source",
+      "code": "cms"
+    },
+    {
+      "name": "Competency Center",
+      "code": "cpw"
+    },
+    {
+      "name": "Computer Science Index",
+      "code": "ckh"
+    },
+    {
+      "name": "Computer Source: Consumer Edition",
+      "code": "cph"
+    },
+    {
+      "name": "Computers & Applied Sciences Complete",
+      "code": "iih"
+    },
+    {
+      "name": "Consumer Health Complete",
+      "code": "cmh"
+    },
+    {
+      "name": "Consumer Health Complete on EBSCOhost",
+      "code": "c9h"
+    },
+    {
+      "name": "Consumer Health Reference Center eBook Subscription",
+      "code": "e872sww"
+    },
+    {
+      "name": "Consumer Health Ultimate",
+      "code": "chp"
+    },
+    {
+      "name": "Consumer Health Ultimate eBook Subscription",
+      "code": "e706sww"
+    },
+    {
+      "name": "Criminal Justice Abstracts",
+      "code": "cja"
+    },
+    {
+      "name": "Criminal Justice Abstracts with Full Text",
+      "code": "i3h"
+    },
+    {
+      "name": "CRN Proprietary",
+      "code": "crn"
+    },
+    {
+      "name": "CrossRef",
+      "code": "srh"
+    },
+    {
+      "name": "Current Abstracts",
+      "code": "cuh"
+    },
+    {
+      "name": "Current Biography Illustrated (H.W. Wilson)",
+      "code": "cbi"
+    },
+    {
+      "name": "Current Events and History Periodicals, 1691-1912",
+      "code": "cep"
+    },
+    {
+      "name": "Database of Abstracts of Reviews of Effects",
+      "code": "dah"
+    },
+    {
+      "name": "Dentistry & Oral Sciences Source",
+      "code": "ddh"
+    },
+    {
+      "name": "Dissent Magazine Archive",
+      "code": "dia"
+    },
+    {
+      "name": "Drama, Humor, and Fine Arts Periodicals, 1764-1877",
+      "code": "dap"
+    },
+    {
+      "name": "DynaMed",
+      "code": "dme"
+    },
+    {
+      "name": "eBook Collection",
+      "code": "nlebk"
+    },
+    {
+      "name": "eBook Academic Collection  - North America",
+      "code": "e000xna"
+    },
+    {
+      "name": "eBook Academic Collection  - World Wide",
+      "code": "e000xww"
+    },
+    {
+      "name": "eBook Arabic Collection  - World Wide",
+      "code": "e065sww"
+    },
+    {
+      "name": "eBook Business Collection  - North America",
+      "code": "e020mna"
+    },
+    {
+      "name": "eBook Business Collection  - World Wide",
+      "code": "e020mww"
+    },
+    {
+      "name": "eBook BusinessCore",
+      "code": "e220xww"
+    },
+    {
+      "name": "eBook Canadian Collection",
+      "code": "e700sca"
+    },
+    {
+      "name": "eBook Caribbean Collection  - World Wide",
+      "code": "e045mww"
+    },
+    {
+      "name": "eBook Clinical Collection",
+      "code": "e600xww"
+    },
+    {
+      "name": "eBook Community College Collection",
+      "code": "e900xww"
+    },
+    {
+      "name": "eBook Comprehensive Academic Collection - North America",
+      "code": "e025xna"
+    },
+    {
+      "name": "eBook Comprehensive Academic Collection - World Wide",
+      "code": "e025xww"
+    },
+    {
+      "name": "eBook Education Collection",
+      "code": "e095mww"
+    },
+    {
+      "name": "eBook EngineeringCore",
+      "code": "e230xww"
+    },
+    {
+      "name": "eBook German Collection",
+      "code": "e085xww"
+    },
+    {
+      "name": "eBook High School Collection",
+      "code": "e862xna"
+    },
+    {
+      "name": "eBook History Collection  - North America",
+      "code": "e089mna"
+    },
+    {
+      "name": "eBook History Collection  - World Wide",
+      "code": "e089mww"
+    },
+    {
+      "name": "eBook ITCore",
+      "code": "e250xww"
+    },
+    {
+      "name": "eBook K-8 Collection",
+      "code": "e860xna"
+    },
+    {
+      "name": "eBook Leadership & Management Starter Collection",
+      "code": "e276sww"
+    },
+    {
+      "name": "eBook Open Access (OA) Collection (EBSCOhost)",
+      "code": "e001mww"
+    },
+    {
+      "name": "eBook Poetry & Short Story Reference Center",
+      "code": "e092sww"
+    },
+    {
+      "name": "eBook Public Library Collection  - North America",
+      "code": "e700xna"
+    },
+    {
+      "name": "eBook Public Library Collection  - World Wide",
+      "code": "e700xww"
+    },
+    {
+      "name": "eBook Religion Collection  - North America",
+      "code": "e093mna"
+    },
+    {
+      "name": "eBook Religion Collection  - World Wide",
+      "code": "e093mww"
+    },
+    {
+      "name": "eBook Subscription Diversity & Ethnic Studies",
+      "code": "e091sww"
+    },
+    {
+      "name": "eBook Subscription Super Collection",
+      "code": "e010xww"
+    },
+    {
+      "name": "eBooks for FE Collection (UK)",
+      "code": "e000muk"
+    },
+    {
+      "name": "Hiperkitap (eBook Collection)",
+      "code": "e011xww"
+    },
+    {
+      "name": "EBSCO Biotechnology Collection: India",
+      "code": "bti"
+    },
+    {
+      "name": "EBSCO Business Basics",
+      "code": "bub"
+    },
+    {
+      "name": "EBSCO Chemical Engineering Collection: India",
+      "code": "ece"
+    },
+    {
+      "name": "EBSCO Engineering Collection: India",
+      "code": "eeg"
+    },
+    {
+      "name": "EBSCO Environmental Engineering Collection: India",
+      "code": "eei"
+    },
+    {
+      "name": "EBSCO Geotechnology Collection: India",
+      "code": "ebg"
+    },
+    {
+      "name": "EBSCO Management Collection",
+      "code": "crh"
+    },
+    {
+      "name": "EBSCO MegaFILE",
+      "code": "keh"
+    },
+    {
+      "name": "EBSCO Nanotechnology Collection: India",
+      "code": "eni"
+    },
+    {
+      "name": "EBSCO Pharmacy Collection: India",
+      "code": "phi"
+    },
+    {
+      "name": "EBSCO Polytechnic Studies Collection: India",
+      "code": "epi"
+    },
+    {
+      "name": "EBSCOlearn Ranger Rick",
+      "code": "rrh"
+    },
+    {
+      "name": "ECA Full Text Collection",
+      "code": "e1h"
+    },
+    {
+      "name": "Econlit",
+      "code": "ecn"
+    },
+    {
+      "name": "Econlit with Full Text",
+      "code": "eoh"
+    },
+    {
+      "name": "Economia y Negocios",
+      "code": "agh"
+    },
+    {
+      "name": "Education Abstracts (H.W. Wilson)",
+      "code": "eax"
+    },
+    {
+      "name": "Education Full Text (H.W. Wilson)",
+      "code": "eft"
+    },
+    {
+      "name": "Education Index Retrospective: 1929-1983 (H.W. Wilson)",
+      "code": "eir"
+    },
+    {
+      "name": "Educational Administration Abstracts",
+      "code": "20h"
+    },
+    {
+      "name": "Education Research Complete",
+      "code": "ehh"
+    },
+    {
+      "name": "Education Source Product",
+      "code": "eue"
+    },
+    {
+      "name": "Education Source Ultimate",
+      "code": "esu"
+    },
+    {
+      "name": "EMBASE",
+      "code": "eba"
+    },
+    {
+      "name": "Encyclopedia of Australian Mammals",
+      "code": "mmh"
+    },
+    {
+      "name": "Energy & Power Source",
+      "code": "enr"
+    },
+    {
+      "name": "Engineering Source",
+      "code": "egs"
+    },
+    {
+      "name": "English Language Learner Reference Center",
+      "code": "elr"
+    },
+    {
+      "name": "Entrepreneurial Studies Source",
+      "code": "ent"
+    },
+    {
+      "name": "Environment Complete",
+      "code": "eih"
+    },
+    {
+      "name": "Environment Index",
+      "code": "egh"
+    },
+    {
+      "name": "Environment Source Ultimate",
+      "code": "evu"
+    },
+    {
+      "name": "E-Journals",
+      "code": "eoah"
+    },
+    {
+      "name": "Ergonomics Abstracts",
+      "code": "ega"
+    },
+    {
+      "name": "Ergonomics Studies Source",
+      "code": "egf"
+    },
+    {
+      "name": "ERIC",
+      "code": "eric"
+    },
+    {
+      "name": "Essay & General Literature Index (H.W. Wilson)",
+      "code": "egi"
+    },
+    {
+      "name": "Essay & General Literature Index Retrospective (H.W. Wilson)",
+      "code": "egr"
+    },
+    {
+      "name": "Ethnic Diversity Source",
+      "code": "ets"
+    },
+    {
+      "name": "European Views of the Americas 1493 to 1750",
+      "code": "hev"
+    },
+    {
+      "name": "Exploring Race in Society",
+      "code": "psr"
+    },
+    {
+      "name": "Family & Society Studies Worldwide",
+      "code": "flh"
+    },
+    {
+      "name": "Family Studies Abstracts",
+      "code": "26h"
+    },
+    {
+      "name": "Federal Research in Progress",
+      "code": "fed"
+    },
+    {
+      "name": "Fiction Core Collection (H.W. Wilson)",
+      "code": "fcx"
+    },
+    {
+      "name": "Film & Television Literature Index",
+      "code": "fah"
+    },
+    {
+      "name": "Film & Television Literature Index with Full Text",
+      "code": "f3h"
+    },
+    {
+      "name": "Finance Source",
+      "code": "l3r"
+    },
+    {
+      "name": "Financial Times",
+      "code": "fit"
+    },
+    {
+      "name": "Fish, Fisheries & Aquatic Biodiversity Worldwide",
+      "code": "ffw"
+    },
+    {
+      "name": "Fonte Academica",
+      "code": "foh"
+    },
+    {
+      "name": "Food Science & Technology Abstracts",
+      "code": "ffh"
+    },
+    {
+      "name": "Food Science Source",
+      "code": "fsr"
+    },
+    {
+      "name": "Forbes Archive",
+      "code": "fba"
+    },
+    {
+      "name": "Foreign Language Periodicals in America, 1684-1904",
+      "code": "flp"
+    },
+    {
+      "name": "Frick Art Reference Library Periodicals Index",
+      "code": "fai"
+    },
+    {
+      "name": "FSTA with Full Text",
+      "code": "ftt"
+    },
+    {
+      "name": "Fuente Academica",
+      "code": "zbh"
+    },
+    {
+      "name": "Fuente Academica Plus",
+      "code": "fap"
+    },
+    {
+      "name": "Fuente Academica Premier",
+      "code": "fua"
+    },
+    {
+      "name": "Funk & Wagnalls New World Encyclopedia",
+      "code": "funk"
+    },
+    {
+      "name": "GalleryWatch CRS Reports",
+      "code": "glw"
+    },
+    {
+      "name": "Garden, Landscape & Horticulture Literature Index",
+      "code": "puh"
+    },
+    {
+      "name": "Gender Studies Database",
+      "code": "fmh"
+    },
+    {
+      "name": "General Science Abstracts (H.W. Wilson)",
+      "code": "gsa"
+    },
+    {
+      "name": "General Science Full Text (H.W. Wilson)",
+      "code": "gft"
+    },
+    {
+      "name": "General Science Collection",
+      "code": "gsh"
+    },
+    {
+      "name": "Geology Source",
+      "code": "gef"
+    },
+    {
+      "name": "GeoRef",
+      "code": "geh"
+    },
+    {
+      "name": "GeoRef in Process",
+      "code": "guh"
+    },
+    {
+      "name": "GeoRef with Full Text",
+      "code": "gof"
+    },
+    {
+      "name": "GIDEON (Global Infectious Disease and Epidemiology Network)",
+      "code": "gqh"
+    },
+    {
+      "name": "Global Health",
+      "code": "lhh"
+    },
+    {
+      "name": "Global Health Archive",
+      "code": "gha"
+    },
+    {
+      "name": "GlobalPost",
+      "code": "gpn"
+    },
+    {
+      "name": "Graphic Novels Core Collection (H.W. Wilson)",
+      "code": "gnx"
+    },
+    {
+      "name": "GreenFILE",
+      "code": "8gh"
+    },
+    {
+      "name": "Health & Psychosocial Instruments",
+      "code": "hpi"
+    },
+    {
+      "name": "Health Business FullTEXT",
+      "code": "hbh"
+    },
+    {
+      "name": "Health Business FullTEXT Elite",
+      "code": "heh"
+    },
+    {
+      "name": "Health News",
+      "code": "nrcn"
+    },
+    {
+      "name": "Health News (Spanish)",
+      "code": "hns"
+    },
+    {
+      "name": "Health Policy Reference Center",
+      "code": "her"
+    },
+    {
+      "name": "Health Source: Consumer Edition",
+      "code": "hxh"
+    },
+    {
+      "name": "Health Source: Nursing/Academic Edition",
+      "code": "hch"
+    },
+    {
+      "name": "Health Technology Assessments",
+      "code": "hta"
+    },
+    {
+      "name": "HEED: Health Economic Evaluations Database",
+      "code": "hed"
+    },
+    {
+      "name": "Hispanic American Periodicals Index",
+      "code": "hap"
+    },
+    {
+      "name": "Historical Abstracts",
+      "code": "hia"
+    },
+    {
+      "name": "Historical Abstracts with Full Text",
+      "code": "30h"
+    },
+    {
+      "name": "History or Science, Technology and Medicine",
+      "code": "htm"
+    },
+    {
+      "name": "History Reference Source",
+      "code": "khh"
+    },
+    {
+      "name": "History Reference Source eBook Subscription",
+      "code": "e871sww"
+    },
+    {
+      "name": "History Reference Ultimate",
+      "code": "hpr"
+    },
+    {
+      "name": "History Reference Ultimate eBook Subscription",
+      "code": "e803sww"
+    },
+    {
+      "name": "Hobbies & Crafts Source",
+      "code": "cfh"
+    },
+    {
+      "name": "Home Improvement Source",
+      "code": "h4h"
+    },
+    {
+      "name": "Hoover's Company Capsules",
+      "code": "hcap"
+    },
+    {
+      "name": "Hoover's Company Profiles",
+      "code": "hpro"
+    },
+    {
+      "name": "Hospitality & Tourism Index",
+      "code": "hoh"
+    },
+    {
+      "name": "Hospitality & Tourism Index Complete",
+      "code": "hjh"
+    },
+    {
+      "name": "Human Resources Abstracts",
+      "code": "22h"
+    },
+    {
+      "name": "Humanities & Social Sciences Index Retrospective: 1907-1984 (H.W. Wilson)",
+      "code": "hsr"
+    },
+    {
+      "name": "Humanities Abstracts (H.W. Wilson)",
+      "code": "hma"
+    },
+    {
+      "name": "Humanities Full Text (H.W. Wilson)",
+      "code": "hft"
+    },
+    {
+      "name": "Humanities Index Retrospective: 1907-1984 (H.W. Wilson)",
+      "code": "hmr"
+    },
+    {
+      "name": "Humanities International Complete",
+      "code": "hlh"
+    },
+    {
+      "name": "Humanities International Index",
+      "code": "hgh"
+    },
+    {
+      "name": "Humanities Source",
+      "code": "hus"
+    },
+    {
+      "name": "Humanities Source Ultimate",
+      "code": "hsi"
+    },
+    {
+      "name": "Index to Printed Music",
+      "code": "ipm"
+    },
+    {
+      "name": "Index Islamicus",
+      "code": "ich"
+    },
+    {
+      "name": "Index to 19th-Century Anerican Art Periodicals",
+      "code": "iap"
+    },
+    {
+      "name": "Index to Jewish Periodicals",
+      "code": "jph"
+    },
+    {
+      "name": "Index to Legal Periodicals & Books (H.W. Wilson)",
+      "code": "lpb"
+    },
+    {
+      "name": "Index to Legal Periodicals & Books Full Text (H.W. Wilson)",
+      "code": "lft"
+    },
+    {
+      "name": "Index to Legal Periodicals Retrospective: 1908-1981 (H.W. Wilson)",
+      "code": "lpr"
+    },
+    {
+      "name": "Information Technology Learning Center",
+      "code": "l4r"
+    },
+    {
+      "name": "Inside Serials and Conference Proceedings",
+      "code": "edsbl"
+    },
+    {
+      "name": "Inspec",
+      "code": "inh"
+    },
+    {
+      "name": "Inspec Archive",
+      "code": "ieh"
+    },
+    {
+      "name": "Inspec with Full Text",
+      "code": "int"
+    },
+    {
+      "name": "Institutional Repository Database",
+      "code": "ird"
+    },
+    {
+      "name": "Insurance Periodicals Index",
+      "code": "iph"
+    },
+    {
+      "name": "International Bibliography of Theater & Dance",
+      "code": "iyh"
+    },
+    {
+      "name": "International Bibliography of Theater & Dance with Full Text",
+      "code": "ibh"
+    },
+    {
+      "name": "International Pharmaceutical Abstracts",
+      "code": "ipa"
+    },
+    {
+      "name": "International Political Science Abstracts",
+      "code": "ijh"
+    },
+    {
+      "name": "International Security & Counter Terrorism Reference Center",
+      "code": "tsh"
+    },
+    {
+      "name": "IT Source",
+      "code": "l4r"
+    },
+    {
+      "name": "Iter Bibliography",
+      "code": "itb"
+    },
+    {
+      "name": "Jewish Studies Source",
+      "code": "jss"
+    },
+    {
+      "name": "Arte Publico Hispanic Historical Collection: Series 2",
+      "code": "h6b"
+    },
+    {
+      "name": "Leadership & Management Learning Center",
+      "code": "l2r"
+    },
+    {
+      "name": "Leadership & Management Learning Center plus",
+      "code": "h2r"
+    },
+    {
+      "name": "The Left Index",
+      "code": "fqh"
+    },
+    {
+      "name": "Legal Collection",
+      "code": "lgh"
+    },
+    {
+      "name": "Legal Information Source",
+      "code": "lir"
+    },
+    {
+      "name": "Legal Information Source Main Edition",
+      "code": "lcm"
+    },
+    {
+      "name": "Legal Source",
+      "code": "lgs"
+    },
+    {
+      "name": "LGBTQ+ Life",
+      "code": "qrh"
+    },
+    {
+      "name": "LGBTQ+ Source",
+      "code": "qth"
+    },
+    {
+      "name": "Library Literature & Information Science Retrospective: 1905-1983 (H.W. Wilson)",
+      "code": "llr"
+    },
+    {
+      "name": "LIBROS EN VENTA en América Latina y España",
+      "code": "vlh"
+    },
+    {
+      "name": "Library, Information Science & Technology Abstracts (LISTA)",
+      "code": "lxh"
+    },
+    {
+      "name": "Library & Information Science Source",
+      "code": "lls"
+    },
+    {
+      "name": "Library Literature & Information Science Full Text (H.W. Wilson)",
+      "code": "llf"
+    },
+    {
+      "name": "Library Literature & Information Science Index (H.W. Wilson)",
+      "code": "lii"
+    },
+    {
+      "name": "Linguistics Abstracts Online",
+      "code": "lao"
+    },
+    {
+      "name": "LISTA with Full Text",
+      "code": "lih"
+    },
+    {
+      "name": "Literary Reference Source",
+      "code": "lfh"
+    },
+    {
+      "name": "Literary Reference Source eBook Subscription",
+      "code": "e870sww"
+    },
+    {
+      "name": "Literary Reference Source Main Edition",
+      "code": "lrm"
+    },
+    {
+      "name": "Literary Reference Plus",
+      "code": "lkh"
+    },
+    {
+      "name": "Literary Reference Ultimate",
+      "code": "ltr"
+    },
+    {
+      "name": "Literary Reference Ultimate eBook Subscription",
+      "code": "e804sww"
+    },
+    {
+      "name": "MagillOnLiterature",
+      "code": "m0h"
+    },
+    {
+      "name": "MagillOnLiterature Plus",
+      "code": "mjh"
+    },
+    {
+      "name": "MainFile",
+      "code": "mfi"
+    },
+    {
+      "name": "MAS Complete",
+      "code": "mat"
+    },
+    {
+      "name": "MAS High Search Main Edition",
+      "code": "mae"
+    },
+    {
+      "name": "MAS Reference eBook Subscription",
+      "code": "e865sww"
+    },
+    {
+      "name": "MAS Ultra - School Edition",
+      "code": "ulh"
+    },
+    {
+      "name": "MAS Ultra--Public Library Edition",
+      "code": "muh"
+    },
+    {
+      "name": "Masons, Odd-Fellows and Other Societal Periodicals, 1794-1877",
+      "code": "msp"
+    },
+    {
+      "name": "MasterFILE Complete",
+      "code": "f6h"
+    },
+    {
+      "name": "MasterFILE Elite",
+      "code": "fth"
+    },
+    {
+      "name": "MasterFILE Main Edition",
+      "code": "mfm"
+    },
+    {
+      "name": "MasterFILE Premier",
+      "code": "f5h"
+    },
+    {
+      "name": "MasterFILE Reference eBook Subscription",
+      "code": "e864sww"
+    },
+    {
+      "name": "Mathematics Source",
+      "code": "msf"
+    },
+    {
+      "name": "McClatchy-Tribune Collection",
+      "code": "krh"
+    },
+    {
+      "name": "Medical, Biotech & Pharma Collection for EBSCOhost AI Exchange",
+      "code": "axm"
+    },
+    {
+      "name": "MedicLatina",
+      "code": "lth"
+    },
+    {
+      "name": "MEDLINE",
+      "code": "cmedm"
+    },
+    {
+      "name": "MEDLINE Complete",
+      "code": "mdc"
+    },
+    {
+      "name": "MEDLINE with Full Text",
+      "code": "mnh"
+    },
+    {
+      "name": "MEDLINE Ultimate",
+      "code": "mdl"
+    },
+    {
+      "name": "Mental Measurements Yearbook",
+      "code": "loh"
+    },
+    {
+      "name": "Mental Measurements Yearbook with Tests in Print",
+      "code": "mmt"
+    },
+    {
+      "name": "Mental Measurements Yearbook with Tests in Print Internacional",
+      "code": "ppe"
+    },
+    {
+      "name": "Middle & Junior High School Core Collection (H.W. Wilson)",
+      "code": "mjx"
+    },
+    {
+      "name": "Middle Eastern & Central Asian Studies",
+      "code": "fxh"
+    },
+    {
+      "name": "Middle Search Main Edition",
+      "code": "mme"
+    },
+    {
+      "name": "Middle Search Plus",
+      "code": "mih"
+    },
+    {
+      "name": "Middle Search Reference eBook Subscription",
+      "code": "e866sww"
+    },
+    {
+      "name": "Military & Government Collection",
+      "code": "mth"
+    },
+    {
+      "name": "Military and Law Enforcement Periodicals, 1691-1877",
+      "code": "mle"
+    },
+    {
+      "name": "MLA Directory of Periodicals",
+      "code": "kah"
+    },
+    {
+      "name": "MLA International Bibliography",
+      "code": "mzh"
+    },
+    {
+      "name": "MLA International Bibliography with Full Text",
+      "code": "mlf"
+    },
+    {
+      "name": "Music Catalog - Library of Congress",
+      "code": "mcg"
+    },
+    {
+      "name": "The Music Index",
+      "code": "mah"
+    },
+    {
+      "name": "Music Index Archive",
+      "code": "mia"
+    },
+    {
+      "name": "Music Index with Full Text",
+      "code": "mft"
+    },
+    {
+      "name": "The Nation Archive",
+      "code": "nih"
+    },
+    {
+      "name": "The Nation Archive (DFG)",
+      "code": "dfn"
+    },
+    {
+      "name": "The Nation Archive Premium Edition",
+      "code": "n0h"
+    },
+    {
+      "name": "The National Review Archive",
+      "code": "nch"
+    },
+    {
+      "name": "NCA Collection",
+      "code": "ueh"
+    },
+    {
+      "name": "New Scientist Archive",
+      "code": "n2h"
+    },
+    {
+      "name": "The New Republic Archive",
+      "code": "fjh"
+    },
+    {
+      "name": "The New Republic Archive (DFG)",
+      "code": "dfg"
+    },
+    {
+      "name": "New Testament Abstracts",
+      "code": "rvh"
+    },
+    {
+      "name": "Newspaper Source",
+      "code": "nfh"
+    },
+    {
+      "name": "Newspaper Source Plus",
+      "code": "n5h"
+    },
+    {
+      "name": "Newswires",
+      "code": "nsm"
+    },
+    {
+      "name": "Non-Book Materials Core Collection (H.W. Wilson)",
+      "code": "nbm"
+    },
+    {
+      "name": "NHS Economic Evaluation Database",
+      "code": "eed"
+    },
+    {
+      "name": "Nonprofit Organization Reference Center",
+      "code": "nor"
+    },
+    {
+      "name": "NTIS",
+      "code": "nts"
+    },
+    {
+      "name": "NoveList",
+      "code": "noh"
+    },
+    {
+      "name": "NoveList K-8",
+      "code": "nnh"
+    },
+    {
+      "name": "NoveList Plus",
+      "code": "neh"
+    },
+    {
+      "name": "NoveList Plus K-8",
+      "code": "njh"
+    },
+    {
+      "name": "Nursing & Allied Health Collection: Comprehensive",
+      "code": "nyh"
+    },
+    {
+      "name": "Old Testament Abstracts",
+      "code": "oah"
+    },
+    {
+      "name": "OmniFile Full Text Mega (H.W. Wilson)",
+      "code": "ofm"
+    },
+    {
+      "name": "OmniFile Full Text Select (H.W. Wilson)",
+      "code": "ofs"
+    },
+    {
+      "name": "OpenDissertations",
+      "code": "ddu"
+    },
+    {
+      "name": "Patient Education Reference Center (PERC)",
+      "code": "perc"
+    },
+    {
+      "name": "Peace Research Abstracts",
+      "code": "24h"
+    },
+    {
+      "name": "PEP Archive",
+      "code": "pph"
+    },
+    {
+      "name": "Periodicals of the American West, 1779-1881",
+      "code": "paw"
+    },
+    {
+      "name": "Petroleum Source",
+      "code": "pos"
+    },
+    {
+      "name": "The Philosopher's Index",
+      "code": "phl"
+    },
+    {
+      "name": "The Philosopher's Index with Full Text",
+      "code": "pif"
+    },
+    {
+      "name": "Play Index (H.W. Wilson)",
+      "code": "pix"
+    },
+    {
+      "name": "Poetry & Short Story Reference Source",
+      "code": "prf"
+    },
+    {
+      "name": "Points of View Reference Source",
+      "code": "pwh"
+    },
+    {
+      "name": "Points of View Ultimate",
+      "code": "pvg"
+    },
+    {
+      "name": "Points of View Ultimate eBook Subscription",
+      "code": "e801sww"
+    },
+    {
+      "name": "Political Science Complete",
+      "code": "poh"
+    },
+    {
+      "name": "Polymer Library",
+      "code": "ply"
+    },
+    {
+      "name": "Popular Educational Periodicals, 1758-1889",
+      "code": "eup"
+    },
+    {
+      "name": "Primary Search",
+      "code": "prh"
+    },
+    {
+      "name": "Primary Search Main Edition",
+      "code": "pme"
+    },
+    {
+      "name": "Primary Search Reference eBook Subscription",
+      "code": "e867sww"
+    },
+    {
+      "name": "Professional Development Collection",
+      "code": "tfh"
+    },
+    {
+      "name": "Professional Development Collection Main Edition",
+      "code": "pde"
+    },
+    {
+      "name": "Psychology & Behavioral Sciences Collection",
+      "code": "pbh"
+    },
+    {
+      "name": "PSYNDEX Literature with PSYNDEX Tests",
+      "code": "pdx"
+    },
+    {
+      "name": "Public Administration Abstracts",
+      "code": "21h"
+    },
+    {
+      "name": "Public Affairs Index",
+      "code": "p4h"
+    },
+    {
+      "name": "Public Library Core Collection: Non-Fiction (H.W. Wilson)",
+      "code": "plx"
+    },
+    {
+      "name": "Race Relations Abstracts",
+      "code": "25h"
+    },
+    {
+      "name": "Readers' Guide Abstracts (H.W. Wilson)",
+      "code": "rga"
+    },
+    {
+      "name": "Readers' Guide Full Text Mega (H.W. Wilson)",
+      "code": "rgm"
+    },
+    {
+      "name": "Readers' Guide Full Text Select (H.W. Wilson)",
+      "code": "rgs"
+    },
+    {
+      "name": "Readers' Guide Retrospective: 1890-1982 (H.W. Wilson)",
+      "code": "rgr"
+    },
+    {
+      "name": "Readers' Guide to Periodical Literaure (H.W. Wilson)",
+      "code": "rgl"
+    },
+    {
+      "name": "Referencia Latina",
+      "code": "zah"
+    },
+    {
+      "name": "Regional Business News",
+      "code": "bwh"
+    },
+    {
+      "name": "Regional Business News Plus",
+      "code": "rps"
+    },
+    {
+      "name": "Rehabilitation & Sports Medicine Source",
+      "code": "rss"
+    },
+    {
+      "name": "Religion & Philosophy Collection",
+      "code": "rlh"
+    },
+    {
+      "name": "Religious Periodicals for Women, Children, and Families, 1804-1878",
+      "code": "rpw"
+    },
+    {
+      "name": "Retrospective Index to Music Periodicals (RIPM)",
+      "code": "rph"
+    },
+    {
+      "name": "RILM Abstracts of Music Literature with Full Text",
+      "code": "rft"
+    },
+    {
+      "name": "RILM Abstracts of Music Literature",
+      "code": "ram"
+    },
+    {
+      "name": "RIPM Online Archive of Music Periodicals",
+      "code": "rda"
+    },
+    {
+      "name": "RIPM Preservation Series: European & North American Music Periodicals",
+      "code": "usg"
+    },
+    {
+      "name": "Risk Management Reference Center",
+      "code": "rkh"
+    },
+    {
+      "name": "RISM Series A/II: Music Manuscripts after 1600",
+      "code": "rsm"
+    },
+    {
+      "name": "Russian Academy of Sciences Bibliographies",
+      "code": "rsb"
+    },
+    {
+      "name": "Salud en Español",
+      "code": "h3h"
+    },
+    {
+      "name": "Science & Technology Collection",
+      "code": "syh"
+    },
+    {
+      "name": "Science Full Text Select (H.W. Wilson)",
+      "code": "scf"
+    },
+    {
+      "name": "Science Reference Source",
+      "code": "sch"
+    },
+    {
+      "name": "Science Reference Source eBook Subscription",
+      "code": "e869sww"
+    },
+    {
+      "name": "Science Reference Source Main Edition",
+      "code": "sme"
+    },
+    {
+      "name": "Science Reference Ultimate",
+      "code": "spr"
+    },
+    {
+      "name": "Science Reference Ultimate eBook Subscription",
+      "code": "e805sww"
+    },
+    {
+      "name": "Scientific Periodicals, 1771-1901",
+      "code": "scp"
+    },
+    {
+      "name": "Sears List of Subject Headings (H.W. Wilson)",
+      "code": "sar"
+    },
+    {
+      "name": "Sears: Lista de Encabezamientos de Materia (H.W. Wilson)",
+      "code": "slm"
+    },
+    {
+      "name": "SeLaDoc: Base de datos de Teología Latinoamericana",
+      "code": "ldpuc"
+    },
+    {
+      "name": "Senior High School Core Collection (H.W. Wilson)",
+      "code": "shx"
+    },
+    {
+      "name": "The Serials Directory",
+      "code": "ser"
+    },
+    {
+      "name": "Shock & Vibration Digest",
+      "code": "29h"
+    },
+    {
+      "name": "Short Story Index (H.W. Wilson)",
+      "code": "ssx"
+    },
+    {
+      "name": "Short Story Index Retrospective: 1915-1983 (H.W. Wilson)",
+      "code": "sxr"
+    },
+    {
+      "name": "Slavery and Abolition, 1789-1887",
+      "code": "sla"
+    },
+    {
+      "name": "Small Business Source",
+      "code": "b9h"
+    },
+    {
+      "name": "Small Business Source Main Edition",
+      "code": "sbm"
+    },
+    {
+      "name": "Small Engine Repair Source",
+      "code": "s9h"
+    },
+    {
+      "name": "Social Sciences Abstracts (H.W. Wilson)",
+      "code": "ssa"
+    },
+    {
+      "name": "Social Sciences Full Text (H.W. Wilson)",
+      "code": "ssf"
+    },
+    {
+      "name": "Social Sciences Index Retrospective: 1907-1983 (H.W. Wilson)",
+      "code": "ssr"
+    },
+    {
+      "name": "Social Work Abstracts",
+      "code": "swh"
+    },
+    {
+      "name": "Society for Military History Full Text Collection",
+      "code": "smf"
+    },
+    {
+      "name": "SocINDEX",
+      "code": "snh"
+    },
+    {
+      "name": "SocINDEX with Full Text",
+      "code": "sih"
+    },
+    {
+      "name": "Sociological Collection",
+      "code": "slh"
+    },
+    {
+      "name": "Sociology Source Ultimate",
+      "code": "sxi"
+    },
+    {
+      "name": "Spanish Health Database",
+      "code": "csh"
+    },
+    {
+      "name": "SPORTDiscus",
+      "code": "sph"
+    },
+    {
+      "name": "SPORTDiscus with Full Text",
+      "code": "s3h"
+    },
+    {
+      "name": "Sports Illustrated Magazine Archive",
+      "code": "sma"
+    },
+    {
+      "name": "STM Abstracts",
+      "code": "tmh"
+    },
+    {
+      "name": "STM Source",
+      "code": "asr"
+    },
+    {
+      "name": "Sustainability Reference Center",
+      "code": "sur"
+    },
+    {
+      "name": "Teacher Reference Center",
+      "code": "trh"
+    },
+    {
+      "name": "Texas Reference Center",
+      "code": "tih"
+    },
+    {
+      "name": "Textile Technology Complete",
+      "code": "teh"
+    },
+    {
+      "name": "Textile Technology Index",
+      "code": "tdh"
+    },
+    {
+      "name": "Time Magazine Archive",
+      "code": "tma"
+    },
+    {
+      "name": "TOC Premier EBSCO",
+      "code": "tnh"
+    },
+    {
+      "name": "UK/Ireland Reference Centre",
+      "code": "ukh"
+    },
+    {
+      "name": "ULAKBIM Ulusal Veri Tabanlan (UVT) (ULAKBIM Turkish National Databases)",
+      "code": "uvt"
+    },
+    {
+      "name": "Urban Studies Abstracts",
+      "code": "23h"
+    },
+    {
+      "name": "Urban Studies Source",
+      "code": "urs"
+    },
+    {
+      "name": "U.S. News & World Report Magazine Archive",
+      "code": "rel"
+    },
+    {
+      "name": "Vanity Fair Magazine Archive",
+      "code": "vfa"
+    },
+    {
+      "name": "Vente et Gestion",
+      "code": "frh"
+    },
+    {
+      "name": "Veterinary Source",
+      "code": "vft"
+    },
+    {
+      "name": "Violence & Abuse Abstracts",
+      "code": "28h"
+    },
+    {
+      "name": "Vocational and Career Collection",
+      "code": "voh"
+    },
+    {
+      "name": "Vocational Studies Complete",
+      "code": "v1h"
+    },
+    {
+      "name": "Vocational Studies Premier",
+      "code": "vsh"
+    },
+    {
+      "name": "Water & Oceans Worldwide",
+      "code": "wrw"
+    },
+    {
+      "name": "Wildlife & Ecology Studies Worldwide",
+      "code": "fzh"
+    },
+    {
+      "name": "Women's Periodicals of the Eighteenth and Nineteenth Century, 1733-1844",
+      "code": "wpe"
+    },
+    {
+      "name": "Women's Studies International",
+      "code": "fyh"
+    },
+    {
+      "name": "World Biographies Collection",
+      "code": "wbh"
+    },
+    {
+      "name": "World Book Encyclopedia",
+      "code": "weh"
+    },
+    {
+      "name": "World Book Encyclopedia International",
+      "code": "wih"
+    },
+    {
+      "name": "World Book Periodical Database",
+      "code": "wph"
+    },
+    {
+      "name": "World Politics Review",
+      "code": "wpr"
+    },
+    {
+      "name": "World Textiles",
+      "code": "wta"
+    },
+    {
+      "name": "World War II Archives",
+      "code": "fny"
+    },
+    {
+      "name": "Zoological Record",
+      "code": "lsdzor"
+    }
+  ]
+}
