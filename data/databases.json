@@ -32,6 +32,11 @@
       "code": "asn"
     },
     {
+      "name": "Academic Search Video Collection",
+      "code": "vas"
+    },
+
+    {
       "name": "Advanced Placement Source",
       "code": "aqh"
     },
@@ -238,6 +243,10 @@
     {
       "name": "Art Full Text (H.W. Wilson)",
       "code": "aft"
+    },
+    {
+      "name": "Art Image Collection",
+      "code": "iac"
     },
     {
       "name": "Art Index (H.W. Wilson)",
@@ -792,6 +801,10 @@
       "code": "e600xww"
     },
     {
+      "name": "eBook Collection (EBSCOhost)",
+      "code": "nlebk"
+    },
+    {
       "name": "eBook Community College Collection",
       "code": "e900xww"
     },
@@ -1188,6 +1201,10 @@
       "code": "8gh"
     },
     {
+      "name": "Harvard Faculty Seminar Series",
+      "code": "vhf"
+    },
+    {
       "name": "Health & Psychosocial Instruments",
       "code": "hpi"
     },
@@ -1318,6 +1335,10 @@
     {
       "name": "Humanities Source Ultimate",
       "code": "hsi"
+    },
+    {
+      "name": "Image Collection",
+      "code": "imc"
     },
     {
       "name": "Index to Printed Music",
